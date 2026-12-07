@@ -1,0 +1,28 @@
+{
+  "name": "claude-code",
+  "version": "1.0.0",
+  "description": "An automated lead generation and ringless voicemail outreach system built on n8n. It scrapes local business phone numbers via Apify, scores leads with AI, logs everything to Google Sheets, and drops a ringless voicemail on each qualified prospect.",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node src/scheduler.js",
+    "run-once": "node src/workflow.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jordangagliardo6/Claude-Code.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jordangagliardo6/Claude-Code/issues"
+  },
+  "homepage": "https://github.com/jordangagliardo6/Claude-Code#readme",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10",
+    "googleapis": "^191.0.0",
+    "node-cron": "^4.6.0"
+  }
+}
